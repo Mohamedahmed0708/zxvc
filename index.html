@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Solar System</title>
+    <style>
+        body {
+            background-color: black;
+            width: 100vw;
+            height: 100vh;
+            position: relative;
+            margin: 0px;
+        }
+        .container {
+            width: 600px;
+            height: 600px;
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            border-radius: 50%;
+            border-bottom: 2px solid white;
+            border-right: 2px solid black;
+            animation: rotation 50s linear infinite;
+        }
+        @keyframes rotation {
+            100% {
+                transform: translate(-50%, -50%) rotateZ(-1turn)
+            }
+        }
+        @keyframes rotate {
+            100% {
+                transform: rotate(-360deg) ;
+            }
+        }
+        .sun {
+            position: absolute;
+            width: 140px;
+            height: 140px;
+            background-color: rgb(255, 255, 0);
+            box-shadow: 0px 0px 30px white;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            border-radius: 50%;
+        }
+        .con {
+            width: 100px;
+            height: 100px;
+            top: 50%;
+            left: 50%;
+            margin-left: -50px;
+            margin-top: -50px;
+            position: absolute;
+            transform: rotateZ(45deg) translateX(301.5px);
+        }
+        .con-earth {
+            animation: rotate 20s linear infinite;
+            border-bottom: 1px solid white;
+            border-right: 1px solid transparent;
+            border-radius: 50%;
+            width: 100%;
+            height: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .earth {
+            width: 50px;
+            height: 50px;
+            background-color: rgb(54, 175, 255);
+            border-radius: 50%;
+        }
+        .moon {
+            width: 12px;
+            height: 12px;
+            border-radius: 50%;
+            background-color: rgb(228, 228, 228);
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            margin: -6px 0 0 -6px;
+            transform: rotateZ(45deg) translateX(51px)
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="sun"></div>
+        <div class="con">
+            <div class="con-earth">
+                <div class="earth"></div>
+                <div class="moon"></div>
+            </div>
+        </div>
+    </div>    
+</body>
+</html>
